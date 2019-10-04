@@ -13,3 +13,4 @@ Pending discussion
 * Use the "It should..." technique for the part of the test name after *Test*
 * Use the "XWhenYReturnZ" technique for the part of the test name after *Test*
 * Introduce "testedFunctionName(param1, param2)" in all test errors
+* Implement black-box style testing packages, by leveraging the suffix `_test` in the testing package (suggested by Héctor)
