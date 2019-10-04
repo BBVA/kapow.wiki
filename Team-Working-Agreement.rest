@@ -15,3 +15,4 @@ Pending discussion
 * Introduce "testedFunctionName(param1, param2)" in all test errors
 * Implement black-box style testing packages, by leveraging the suffix `_test` in the testing package (suggested by Héctor)
 * Empty line at the beginning of a function (yes/no/discretionary)
+* Define when are we going to use Pull Request cycles, and when push directly to `master`
