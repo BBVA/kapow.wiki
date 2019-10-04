@@ -7,7 +7,7 @@ Approved
  * One testing the error condition: Testing that HTTP errors propagate to the caller. A standard 400 is sufficient.
 
 
-Discussion Pending
+Pending discussion
 ==================
 
 * Use the "It should..." technique for the part of the test name after *Test*
