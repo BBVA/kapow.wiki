@@ -1,4 +1,5 @@
-# Approved
+Approved
+========
 
 #. Functions at /kapow/internal/client should have two parts: the first preparing the data to be send, and the second one performing the actual request (usually through Request family of functions at /kapow/internal/http)
 #. Functions at /kapow/internal/client should normally have two tests:
@@ -6,7 +7,8 @@
  * One testing the error condition: Testing that HTTP errors propagate to the caller. A standard 400 is sufficient.
 
 
-# Discussion Pending
+Discussion Pending
+==================
 
 * Use the "It should..." technique for the part of the test name after *Test*
 * Use the "XWhenYReturnZ" technique for the part of the test name after *Test*
