@@ -1,0 +1,1 @@
+1. Functions at /kapow/internal/client should have two parts: the first preparing the data to be send, and the second one performing the actual request (usually through Request family of functions at /kapow/internal/http)
